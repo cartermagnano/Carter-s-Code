@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Audio files (optional - remove if you want to track them)
+*.m4a
+*.mp3
+*.wav
+*.mp4
+*.flac
+*.aac
+
+# Output files
+*.json
+*.srt
+*.txt
+!requirements.txt
+!README.md
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Model files (too large for git)
+*.pt
+*.pth
+*.bin
+models/
+checkpoints/
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# Hugging Face cache (optional)
+.cache/
+huggingface/
+
+# Enrollment data (optional - remove if you want to track)
+enrolled_speakers/
+embeddings/
