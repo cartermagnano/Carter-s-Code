@@ -320,7 +320,9 @@ def enroll(
     for audio_path in audio_paths:
         logger.info(f"Enrolling {name} with audio: {audio_path}")
         
-        cmd = [python_exe, str(enroll_script), name, audio_path]
+        # Add --replace flag to automatically replace existing enrollments
+        # This avoids the interactive prompt that fails in subprocess
+        cmd = [python_exe, str(enroll_script), name, audio_path, "--replace"]
         
         try:
             result = subprocess.run(
